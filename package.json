@@ -1,0 +1,13 @@
+{
+  "name": "pokemon-tournament",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch"
+  },
+  "devDependencies": {
+    "@types/angular": "^1.8.9",
+    "@types/angular-route": "^1.7.6",
+    "typescript": "^5.2.2"
+  }
+}
